@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>🎮 بازی ایمنی در زلزله</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700;900&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<!-- صفحه شروع -->
+
+<section id="startScreen" class="screen active">
+
+<div class="card start-card">
+
+<h1>🏠 بازی ایمنی در زلزله</h1>
+
+<p>
+
+در این بازی یاد می‌گیری هنگام وقوع زلزله چه کارهایی درست و چه کارهایی خطرناک هستند.
+
+</p>
+
+<img
+
+class="hero-image"
+
+src="https://cdn-icons-png.flaticon.com/512/1048/1048953.png"
+
+alt="Earthquake"
+
+>
+
+<button id="startBtn">
+
+🎮 شروع بازی
+
+</button>
+
+</div>
+
+</section>
+
+<!-- صفحه بازی -->
+
+<section id="gameScreen" class="screen">
+
+<header>
+
+<div class="score-box">
+
+⭐ امتیاز
+
+<span id="score">0</span>
+
+</div>
+
+<div class="life-box">
+
+❌ خطا
+
+<span id="errors">0</span>/5
+
+</div>
+
+<div class="record-box">
+
+🏆 رکورد
+
+<span id="record">0</span>
+
+</div>
+
+</header>
+
+<div class="progress">
+
+<div id="progressBar"></div>
+
+</div>
+
+<div class="stage">
+
+مرحله
+
+<span id="stageNumber">1</span>
+
+از
+
+<span id="totalStage">20</span>
+
+</div>
+
+<div class="scene">
+
+<img
+
+id="sceneImage"
+
+src="https://cdn-icons-png.flaticon.com/512/619/619153.png"
+
+alt="Scene"
+
+>
+
+</div>
+
+<div class="question-box">
+
+<h2 id="question">
+
+در حال بارگذاری سوال...
+
+</h2>
+
+</div>
+
+<div id="answers" class="answers">
+
+</div>
+
+<div id="message">
+
+</div>
+
+</section>
+
+<!-- پایان بازی -->
+
+<section id="gameOverScreen" class="screen">
+
+<div class="card gameover-card">
+
+<h1>
+
+🚨 بازی تمام شد
+
+</h1>
+
+<p>
+
+امتیاز نهایی شما
+
+</p>
+
+<div id="finalScore">
+
+0
+
+</div>
+
+<p>
+
+🏆 بهترین رکورد
+
+</p>
+
+<div id="bestScore">
+
+0
+
+</div>
+
+<button id="restartBtn">
+
+🔄 شروع دوباره
+
+</button>
+
+</div>
+
+</section>
+
+<!-- پیام شناور -->
+
+<div id="popup" class="popup">
+
+آفرین 🎉
+
+</div>
+
+<!-- صداها -->
+
+<audio id="correctSound"></audio>
+
+<audio id="wrongSound"></audio>
+
+<audio id="gameOverSound"></audio>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
